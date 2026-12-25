@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman</title>
+    <link rel="icon" type="image/svg+xml" href="assets/hangman-icon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <div class="brand">
+                <img src="assets/hangman-icon.svg" alt="Hangman" class="logo">
+                <div>
+                    <h1>Hangman</h1>
+                    <p class="subtitle">Test your vocabulary and save the stickman!</p>
+                </div>
+            </div>
+            <button id="new-game-btn" class="btn btn-primary" type="button">New game</button>
+        </header>
+
+        <div id="error-banner" class="error-banner hidden" role="alert">
+            <span id="error-message">Cannot reach the Java backend on http://localhost:8080.</span>
+            <button id="retry-btn" class="btn btn-small" type="button">Retry</button>
+        </div>
+
+        <main class="board">
+            <section class="panel drawing-panel" aria-label="Hangman drawing">
+                <div class="panel-top">
+                    <span class="label">Drawing</span>
+                    <span id="stage-indicator" class="muted">0 / 10</span>
+                </div>
+
+                <div class="canvas-box">
+                    <svg viewBox="0 0 280 260" class="hangman-svg" aria-hidden="true">
+                        <g class="guide">
+                            <line x1="30" y1="235" x2="150" y2="235" />
+                            <line x1="70" y1="235" x2="70" y2="25" />
+                            <line x1="70" y1="25" x2="190" y2="25" />
+                            <line x1="70" y1="60" x2="105" y2="25" />
+                            <line x1="190" y1="25" x2="190" y2="55" />
+                        </g>
+
+                        <line id="part-1" class="part gallows" x1="30" y1="235" x2="150" y2="235" />
+                        <line id="part-2" class="part gallows" x1="70" y1="235" x2="70" y2="25" />
+                        <g id="part-3" class="part gallows">
+                            <line x1="70" y1="25" x2="190" y2="25" />
+                            <line x1="70" y1="60" x2="105" y2="25" />
+                        </g>
+                        <line id="part-4" class="part rope" x1="190" y1="25" x2="190" y2="55" />
+                        <circle id="part-5" class="part stickman" cx="190" cy="80" r="24" />
+                        <line id="part-6" class="part stickman" x1="190" y1="104" x2="190" y2="165" />
+                        <line id="part-7" class="part stickman" x1="190" y1="120" x2="155" y2="148" />
+                        <line id="part-8" class="part stickman" x1="190" y1="120" x2="225" y2="148" />
+                        <line id="part-9" class="part stickman" x1="190" y1="165" x2="160" y2="208" />
+                        <line id="part-10" class="part stickman" x1="190" y1="165" x2="220" y2="208" />
+
+                        <g id="lost-face" class="part face-lost">
+                            <line x1="179" y1="72" x2="185" y2="78" />
+                            <line x1="185" y1="72" x2="179" y2="78" />
+                            <line x1="195" y1="72" x2="201" y2="78" />
+                            <line x1="201" y1="72" x2="195" y2="78" />
+                            <path d="M 181 92 Q 190 85 199 92" />
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <section class="panel info-panel" aria-label="Game status and word">
+                <div class="status-line">
+                    <span id="status-badge" class="status-tag">In progress</span>
+                    <span id="loading-indicator" class="muted hidden">Loading...</span>
+                </div>
+
+                <p id="status-message" class="status-message">Starting a new game...</p>
+
+                <div class="hint-note">
+                    <div class="panel-top">
+                        <span class="label">Hint</span>
+                        <span id="word-length-badge" class="muted">0 letters</span>
+                    </div>
+                    <p id="hint-text" class="hint-text">...</p>
+                </div>
+
+                <div id="word-slots" class="word-slots" aria-live="polite"></div>
+
+                <div class="counters">
+                    <div class="counter">
+                        <span class="muted">Wrong guesses</span>
+                        <strong id="wrong-counter">0 / 0</strong>
+                    </div>
+                    <div class="counter">
+                        <span class="muted">Attempts left</span>
+                        <strong id="remaining-attempts">0</strong>
+                    </div>
+                </div>
+
+                <div class="bar-track" aria-hidden="true">
+                    <div id="attempts-bar" class="bar-fill"></div>
+                </div>
+            </section>
+        </main>
+
+        <section class="panel keyboard-panel" aria-label="Alphabet keyboard">
+            <div class="panel-top">
+                <span class="label">Pick a letter</span>
+                <span class="muted">or press A–Z on your keyboard</span>
+            </div>
+            <div id="keyboard" class="keyboard"></div>
+        </section>
+
+        <div id="result-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="result-title">
+            <div class="modal-card">
+                <h2 id="result-title">You won!</h2>
+                <p id="result-subtitle" class="muted">Nice work guessing the word.</p>
+                <div class="answer-box">
+                    <span class="muted">The word was</span>
+                    <strong id="answer-word">APPLE</strong>
+                </div>
+                <div class="modal-buttons">
+                    <button id="play-again-btn" class="btn btn-primary" type="button">Play again</button>
+                    <button id="view-board-btn" class="btn" type="button">View board</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            Made with Java &amp; JavaScript &middot; &copy; 2026 Hangman Game
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

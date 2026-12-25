@@ -1,0 +1,1000 @@
+1. apple|A fruit that keeps the doctor away
+2. banana|A long yellow fruit
+3. elephant|The largest land animal
+4. tiger|The national animal of India
+5. lion|Known as the king of the jungle
+6. monkey|An animal that loves bananas
+7. giraffe|The tallest animal
+8. zebra|An animal with black and white stripes
+9. rabbit|A fast animal with long ears
+10. dolphin|A very intelligent sea animal
+11. computer|An electronic machine
+12. keyboard|Used to type on a computer
+13. monitor|Displays the computer screen
+14. mouse|Used to control the cursor
+15. printer|Prints documents on paper
+16. internet|A global network
+17. laptop|A portable computer
+18. mobile|A device used for calling
+19. charger|Used to charge devices
+20. battery|Stores electrical energy
+21. school|A place where students study
+22. teacher|A person who teaches
+23. student|A person who learns
+24. classroom|A room where classes are held
+25. library|A place full of books
+26. notebook|Used for writing notes
+27. pencil|Used for writing and drawing
+28. eraser|Removes pencil marks
+29. ruler|Measures length
+30. backpack|Used to carry school items
+31. bicycle|A two-wheeled vehicle
+32. motorcycle|A two-wheeled motor vehicle
+33. airplane|Flies in the sky
+34. helicopter|Has rotating blades
+35. train|Runs on railway tracks
+36. bus|A public transport vehicle
+37. subway|An underground railway
+38. boat|Travels on water
+39. ship|A large water vehicle
+40. rocket|Used for space travel
+41. mountain|A very high natural landform
+42. river|A flowing water body
+43. desert|A very dry place
+44. forest|A large area covered with trees
+45. ocean|The largest water body
+46. island|Land surrounded by water
+47. volcano|A mountain that erupts
+48. rainbow|Appears after rain
+49. cloud|Floats in the sky
+50. waterfall|Water falling from a height
+51. doctor|Treats sick people
+52. nurse|Assists doctors
+53. hospital|A place for medical treatment
+54. medicine|Used to cure illness
+55. dentist|Treats teeth
+56. police|Maintains law and order
+57. firefighter|Puts out fires
+58. engineer|Designs and builds things
+59. scientist|Conducts experiments
+60. astronaut|Travels into space
+61. cricket|A popular bat and ball game
+62. football|Played with a round ball
+63. hockey|Played using a stick
+64. badminton|Played with a shuttlecock
+65. tennis|Played with a racket
+66. volleyball|Played over a net
+67. chess|A game of strategy
+68. swimming|A water sport
+69. running|A race on foot
+70. cycling|Riding a bicycle
+71. pizza|A popular Italian dish
+72. burger|A sandwich with a patty
+73. sandwich|Made with slices of bread
+74. chocolate|A sweet treat
+75. biscuit|Often eaten with tea
+76. popcorn|A popular movie snack
+77. icecream|A frozen dessert
+78. mango|The king of fruits
+79. orange|A citrus fruit
+80. pineapple|A tropical fruit with a spiky skin
+81. planet|Orbits a star
+82. earth|Our home planet
+83. moon|Earth's natural satellite
+84. sun|The star of our solar system
+85. galaxy|A huge collection of stars
+86. telescope|Used to observe distant objects
+87. satellite|Orbits a planet
+88. asteroid|A rocky object in space
+89. comet|Has a glowing tail
+90. eclipse|Blocks the Sun or Moon temporarily
+91. java|A programming language
+92. python|A popular programming language
+93. algorithm|A step-by-step solution
+94. database|Stores organized information
+95. website|A collection of web pages
+96. browser|Used to access websites
+97. password|Protects your account
+98. robot|A programmable machine
+99. artificial|Not natural
+100. intelligence|The ability to learn and reasons
+101. guitar|A musical instrument with six strings
+102. piano|A keyboard musical instrument
+103. violin|A string instrument played with a bow
+104. trumpet|A brass musical instrument
+105. drummer|A person who plays the drums
+106. microphone|Used to amplify sound
+107. speaker|Produces audio output
+108. camera|Used to capture photographs
+109. photograph|A captured image
+110. painting|Artwork made with colors
+111. sculptor|A person who creates statues
+112. museum|A place where historical objects are displayed
+113. artist|A person who creates art
+114. dancer|A person who performs dance
+115. singer|A person who sings songs
+116. actor|A person who performs in movies
+117. director|Leads the making of a movie
+118. cinema|A place to watch movies
+119. popcorn|A common movie snack
+120. audience|People watching a performance
+121. library|A place where books are kept
+122. dictionary|A book containing word meanings
+123. encyclopedia|A book containing detailed information
+124. newspaper|Printed daily news
+125. magazine|A periodical publication
+126. bookmark|Keeps your place in a book
+127. chapter|A section of a book
+128. paragraph|A group of related sentences
+129. sentence|A complete group of words
+130. alphabet|A set of letters
+131. calendar|Shows dates and months
+132. compass|Shows directions
+133. telescope|Used to observe distant objects
+134. microscope|Used to view tiny objects
+135. laboratory|A place for scientific experiments
+136. chemistry|Study of substances and reactions
+137. physics|Study of matter and energy
+138. biology|Study of living organisms
+139. mathematics|Study of numbers and shapes
+140. geography|Study of Earth and places
+141. history|Study of past events
+142. parliament|Where laws are discussed
+143. democracy|Government chosen by the people
+144. president|Head of a republic
+145. minister|A government official
+146. election|Process of choosing leaders
+147. passport|Document used for international travel
+148. airport|Place where airplanes take off and land
+149. station|Place where trains stop
+150. ticket|Required for travel
+151. suitcase|Used to carry luggage
+152. tourist|A person visiting a new place
+153. hotel|A place where travelers stay
+154. restaurant|A place where meals are served
+155. waiter|Serves food in a restaurant
+156. chef|A professional cook
+157. breakfast|The first meal of the day
+158. lunch|The midday meal
+159. dinner|The evening meal
+160. recipe|Instructions for preparing food
+161. vegetable|A healthy plant-based food
+162. spinach|A green leafy vegetable
+163. carrot|An orange root vegetable
+164. cabbage|A leafy vegetable
+165. potato|A common underground vegetable
+166. tomato|A red fruit often used as a vegetable
+167. cucumber|A long green vegetable
+168. onion|A vegetable that may cause tears
+169. garlic|Adds flavor to food
+170. pepper|A common spice
+171. coconut|A hard-shelled tropical fruit
+172. papaya|A tropical fruit with orange flesh
+173. grapes|Small fruits growing in bunches
+174. strawberry|A small red fruit
+175. blueberry|A small blue fruit
+176. watermelon|A large juicy summer fruit
+177. cherry|A small red fruit with a seed
+178. peach|A soft fruit with fuzzy skin
+179. pear|A sweet green fruit
+180. kiwi|A brown fruit with green flesh
+181. butterfly|A colorful flying insect
+182. mosquito|An insect that bites people
+183. dragonfly|An insect with transparent wings
+184. grasshopper|An insect that jumps high
+185. honeybee|Produces honey
+186. spider|An eight-legged creature
+187. tortoise|A slow-moving reptile
+188. crocodile|A large reptile living in water
+189. kangaroo|An Australian animal that jumps
+190. penguin|A bird that cannot fly
+191. ostrich|The largest bird
+192. peacock|India's national bird
+193. sparrow|A small common bird
+194. pigeon|A bird often seen in cities
+195. eagle|A bird with excellent eyesight
+196. owl|A bird active at night
+197. parrot|A bird that can mimic speech
+198. flamingo|A pink long-legged bird
+199. woodpecker|A bird that pecks tree trunks
+200. hummingbird|A tiny bird that hovers while flying
+201. ambulance|An emergency medical vehicle
+202. pharmacist|A person who prepares medicines
+203. surgeon|A doctor who performs operations
+204. thermometer|Measures temperature
+205. stethoscope|Used by doctors to hear heartbeats
+206. syringe|Used to inject medicine
+207. bandage|Used to cover wounds
+208. wheelchair|Used by people who cannot walk
+209. pharmacy|A place where medicines are sold
+210. vaccine|Protects against diseases
+211. calculator|Performs mathematical calculations
+212. notebook|Used for writing notes
+213. clipboard|Holds sheets of paper
+214. marker|Used to write on whiteboards
+215. crayon|Colored wax used for drawing
+216. sharpener|Used to sharpen pencils
+217. compassbox|Contains geometry instruments
+218. protractor|Measures angles
+219. calculator|Electronic device for calculations
+220. blackboard|Teachers write on it with chalk
+221. screwdriver|Used to tighten screws
+222. hammer|Used to drive nails
+223. wrench|Used to tighten bolts
+224. pliers|Used to grip objects
+225. drill|Makes holes in surfaces
+226. ladder|Used to reach high places
+227. toolbox|Stores tools
+228. flashlight|Portable source of light
+229. generator|Produces electricity
+230. engine|Provides power to vehicles
+231. submarine|Travels underwater
+232. yacht|A luxurious boat
+233. canoe|A narrow boat
+234. scooter|A lightweight two-wheeler
+235. tractor|Used on farms
+236. bulldozer|Used for moving soil
+237. excavator|Used for digging
+238. crane|Lifts heavy objects
+239. forklift|Lifts goods in warehouses
+240. parachute|Slows a person falling from the sky
+241. bakery|A place where bread is made
+242. bakerychef|Works in a bakery
+243. vineyard|A place where grapes are grown
+244. orchard|A place where fruit trees grow
+245. greenhouse|Used to grow plants
+246. gardener|Takes care of plants
+247. fertilizer|Helps plants grow
+248. harvest|Gathering crops from fields
+249. scarecrow|Placed in fields to scare birds
+250. irrigation|Supplying water to crops
+251. diamond|A precious gemstone
+252. emerald|A valuable green gemstone
+253. sapphire|A precious blue gemstone
+254. ruby|A precious red gemstone
+255. crystal|A transparent solid mineral
+256. marble|A decorative stone
+257. granite|A hard building stone
+258. brick|Used to build walls
+259. cement|Used in construction
+260. concrete|Strong building material
+261. tornado|A violently rotating column of air
+262. hurricane|A powerful tropical storm
+263. cyclone|A rotating storm system
+264. earthquake|Shaking of the Earth's surface
+265. tsunami|A giant sea wave
+266. drought|A long period without rain
+267. flood|Overflow of water onto land
+268. lightning|A bright flash during a storm
+269. thunder|The sound after lightning
+270. breeze|A gentle wind
+271. necklace|Worn around the neck
+272. bracelet|Worn around the wrist
+273. ring|Worn on a finger
+274. earring|Jewelry worn on the ear
+275. wallet|Used to keep money
+276. handbag|A bag carried by hand
+277. suitcase|Used for carrying luggage
+278. umbrella|Protects from rain
+279. helmet|Protects the head
+280. gloves|Worn on the hands
+281. blanket|Keeps you warm while sleeping
+282. pillow|Supports the head while sleeping
+283. mattress|Placed on a bed for comfort
+284. curtain|Covers a window
+285. mirror|Reflects your image
+286. cupboard|Used for storing clothes
+287. wardrobe|Large cupboard for clothes
+288. refrigerator|Keeps food cold
+289. toaster|Used to toast bread
+290. blender|Mixes food and drinks
+291. kettle|Boils water
+292. saucepan|Used for cooking food
+293. faucet|Controls the flow of water
+294. chimney|Allows smoke to escape
+295. balcony|Projects from the side of a building
+296. basement|The lowest floor of a building
+297. elevator|Moves people between floors
+298. escalator|A moving staircase
+299. corridor|A passage inside a building
+300. ceiling|The overhead surface of a room
+301. cheetah|The fastest land animal
+302. leopard|A spotted wild big cat
+303. panther|A dark-coated big wild cat
+304. wolf|A wild canine that hunts in packs
+305. fox|A clever wild animal with a bushy tail
+306. bear|A large mammal that hibernates in winter
+307. deer|A graceful forest animal with antlers
+308. camel|An animal with humps adapted to the desert
+309. squirrel|A small rodent that collects nuts
+310. hedgehog|A small mammal covered in spines
+311. koala|An Australian marsupial that eats eucalyptus
+312. panda|A black-and-white bear that eats bamboo
+313. rhinoceros|A large mammal with a horn on its snout
+314. hippopotamus|A huge river mammal from Africa
+315. chimpanzee|An intelligent great ape
+316. gorilla|The largest living primate
+317. otter|A playful aquatic mammal
+318. beaver|A rodent known for building dams
+319. raccoon|A nocturnal mammal with a masked face
+320. badger|A burrowing mammal with facial stripes
+321. whale|The largest marine mammal
+322. shark|A fast predatory ocean fish
+323. octopus|A sea creature with eight arms
+324. jellyfish|A translucent sea animal with tentacles
+325. seahorse|A tiny upright fish with a curled tail
+326. starfish|A five-armed marine creature
+327. lobster|A clawed marine crustacean
+328. crab|A sideways-walking sea crustacean
+329. shrimp|A small swimming crustacean
+330. walrus|An Arctic marine mammal with long tusks
+331. seal|A flipper-footed marine mammal
+332. falcon|A fast bird of prey
+333. hawk|A sharp-eyed bird of prey
+334. swan|A large graceful white waterbird
+335. duck|A waterbird that quacks
+336. goose|A large waterbird that flies in V-formation
+337. rooster|A male chicken that crows at dawn
+338. turkey|A large domestic bird associated with Thanksgiving
+339. pelican|A bird with a large throat pouch for catching fish
+340. seagull|A coastal bird often seen near beaches
+341. canary|A small yellow songbird
+342. swallow|A small bird with a forked tail
+343. robin|A songbird with a reddish-orange breast
+344. vulture|A scavenging bird that circles high in the sky
+345. frog|An amphibian that leaps and croaks
+346. toad|A bumpy-skinned amphibian
+347. lizard|A small scaly reptile
+348. chameleon|A lizard famous for changing its color
+349. cobra|A venomous snake with a hood
+350. anaconda|A giant constrictor snake found in South America
+351. salmon|A fish famous for swimming upstream
+352. tuna|A large fast ocean fish
+353. goldfish|A popular orange pet fish
+354. catfish|A fish with whisker-like feelers
+355. ant|A tiny insect living in organized colonies
+356. beetle|An insect with a hard wing shell
+357. cicada|A loud winged insect known for summer buzzing
+358. firefly|A glowing beetle seen on summer nights
+359. caterpillar|The larval stage of a butterfly
+360. snail|A slow creature carrying a spiral shell
+361. software|Programs and instructions run by a computer
+362. hardware|Physical components of a computer system
+363. processor|The brain of a computer that executes instructions
+364. motherboard|Main circuit board inside a computer
+365. memory|Stores active data for fast CPU access
+366. storage|Long-term space for saving files and programs
+367. server|A computer that provides data to other computers
+368. router|Directs network traffic between devices
+369. firewall|A security barrier that filters network traffic
+370. compiler|Translates source code into machine code
+371. debugger|A tool used to find and fix code errors
+372. variable|A named container that stores a value in code
+373. function|A reusable block of code that performs a task
+374. array|A collection of elements stored at indexed positions
+375. string|A sequence of text characters in programming
+376. boolean|A data type with only true or false values
+377. integer|A whole number without a fractional part
+378. loop|A structure that repeats a block of code
+379. recursion|When a function calls itself to solve a problem
+380. inheritance|An OOP feature where a class acquires another's traits
+381. interface|A contract defining methods a class must implement
+382. package|A namespace used to group related Java classes
+383. exception|An unexpected event that disrupts normal program flow
+384. thread|An independent path of execution in a program
+385. terminal|A text-based window for running system commands
+386. repository|A storage location for tracked project code
+387. commit|A saved snapshot of changes in version control
+388. branch|An independent line of development in Git
+389. encryption|Scrambling data so only authorized users can read it
+390. decryption|Converting scrambled data back into readable text
+391. pixel|The smallest single dot in a digital image
+392. bandwidth|Maximum rate of data transfer over a network
+393. latency|Delay before a data transfer begins
+394. protocol|A set of rules for network communication
+395. domain|Human-readable address of a website
+396. hyperlink|Clickable text or image leading to another page
+397. cookie|Small piece of data stored by a website in a browser
+398. cache|High-speed temporary storage for faster retrieval
+399. cloudware|Applications delivered remotely over the internet
+400. touchscreen|A display that responds directly to finger touch
+401. headphones|Worn over ears to listen to audio privately
+402. earbuds|Tiny speakers placed inside the ear canal
+403. webcam|A video camera connected to a computer
+404. scanner|Converts physical documents into digital images
+405. projector|Displays images onto a large screen or wall
+406. pendrive|A small portable USB flash storage device
+407. harddrive|Magnetic or solid-state internal storage unit
+408. joystick|A handheld control stick for video games
+409. gamepad|A two-handed controller for playing games
+410. smartwatch|A wearable timepiece with digital features
+411. tablet|A flat portable touchscreen computer
+412. modem|Connects a home network to an internet provider
+413. antenna|Captures or transmits wireless radio signals
+414. microchip|A tiny silicon wafer containing electronic circuits
+415. transistor|A semiconductor device that amplifies or switches signals
+416. resistor|An electronic component that limits electric current
+417. capacitor|An electronic component that stores electric charge
+418. sensor|Detects physical changes like heat or motion
+419. laser|A concentrated narrow beam of coherent light
+420. hologram|A three-dimensional image formed by light
+421. bread|A staple baked food made from flour and water
+422. butter|A creamy dairy spread churned from milk
+423. cheese|A dairy product made from pressed milk curds
+424. yogurt|A tangy fermented dairy food
+425. pancake|A flat breakfast cake cooked on a griddle
+426. waffle|A crisp batter cake with a grid pattern
+427. omelette|Beaten eggs cooked and folded in a pan
+428. pasta|An Italian food made from wheat dough
+429. noodles|Long thin strips of boiled dough
+430. soup|A warm liquid dish made by boiling ingredients
+431. salad|A fresh dish of mixed raw vegetables
+432. steak|A thick slice of grilled or seared meat
+433. sausage|Seasoned ground meat inside a casing
+434. muffin|A small cup-shaped baked treat
+435. cupcake|A small frosted cake baked in a paper cup
+436. donut|A sweet fried ring-shaped pastry
+437. brownie|A rich square chocolate baked dessert
+438. pudding|A soft sweet creamy dessert
+439. custard|A sweet dessert sauce made with milk and eggs
+440. honey|A sweet golden syrup produced by bees
+441. sugar|Sweet crystals extracted from sugarcane or beets
+442. salt|A white mineral used to season food
+443. vinegar|A sour liquid used in cooking and pickling
+444. mustard|A tangy yellow condiment made from seeds
+445. ketchup|A sweet and tangy tomato condiment
+446. mayonnaise|A thick creamy dressing made from oil and eggs
+447. pickle|A vegetable preserved in brine or vinegar
+448. almond|An oval edible nut with a pale inside
+449. walnut|A wrinkled nut inside a hard round shell
+450. cashew|A kidney-shaped edible nut
+451. peanut|An underground legume eaten like a nut
+452. pistachio|A green nut inside a naturally split shell
+453. hazelnut|A round nut often paired with chocolate
+454. raisin|A sweet dried grape
+455. apricot|A small golden-orange stone fruit
+456. plum|A smooth-skinned purple or red stone fruit
+457. guava|A tropical fruit with pink or white flesh
+458. lychee|A small sweet fruit with a bumpy red shell
+459. pomegranate|A red fruit filled with juicy ruby seeds
+460. avocado|A creamy green fruit used to make guacamole
+461. lemon|A sour yellow citrus fruit
+462. lime|A small sour green citrus fruit
+463. grapefruit|A large tart citrus fruit
+464. raspberry|A small tart red berry
+465. blackberry|A dark purple clustered berry
+466. cranberry|A tart red berry often made into sauce
+467. melon|A large sweet juicy summer fruit
+468. pumpkin|A large round orange autumn gourd
+469. radish|A crisp pungent root vegetable
+470. beetroot|A deep red sweet root vegetable
+471. cauliflower|A white flower-headed vegetable
+472. broccoli|A green tree-like vegetable
+473. eggplant|A glossy purple vegetable also called aubergine
+474. mushroom|An edible fungus grown in damp places
+475. corn|A yellow grain growing on cobs
+476. wheat|A cereal crop ground into flour
+477. barley|A cereal grain used in soups and malts
+478. rice|A staple white or brown grain eaten worldwide
+479. lentil|A small lens-shaped legume rich in protein
+480. chickpea|A round beige legume used in hummus
+481. coffee|A roasted bean beverage containing caffeine
+482. espresso|A strong concentrated shot of coffee
+483. lemonade|A refreshing sweet-tart lemon drink
+484. smoothie|A thick blended fruit beverage
+485. milkshake|A cold sweet drink of milk and ice cream
+486. ginger|A spicy aromatic root used in cooking and tea
+487. cinnamon|A sweet fragrant spice from tree bark
+488. turmeric|A bright yellow spice used in curries
+489. cardamom|An aromatic green spice pod
+490. coriander|An herb whose leaves and seeds flavor dishes
+491. shirt|A sleeved garment worn on the upper body
+492. tshirt|A casual short-sleeved cotton top
+493. trousers|A two-legged outer garment covering from waist to ankles
+494. jeans|Sturdy denim pants
+495. jacket|A short outer coat worn over clothes
+496. sweater|A knitted garment worn for warmth
+497. hoodie|A casual sweatshirt with an attached hood
+498. coat|A long outer garment worn in cold weather
+499. scarf|A strip of fabric worn around the neck for warmth
+500. necktie|A narrow cloth band worn under a shirt collar
+501. belt|A strap worn around the waist to hold pants
+502. socks|Knitted coverings worn on the feet inside shoes
+503. shoes|Outer footwear worn to protect the feet
+504. sneakers|Comfortable athletic footwear
+505. boots|Sturdy footwear covering the ankle or lower leg
+506. sandals|Open footwear held on with straps
+507. slippers|Soft indoor footwear
+508. hat|A shaped covering worn on the head
+509. cap|A soft hat with a front visor
+510. sunglasses|Darkened glasses protecting eyes from bright light
+511. spectacles|Lenses in a frame worn to improve vision
+512. wristwatch|A small timepiece strapped around the wrist
+513. buttons|Small fasteners sewn onto clothing
+514. zipper|A sliding fastener with interlocking teeth
+515. pocket|A small pouch sewn into clothing
+516. apron|A protective garment worn over clothes while cooking
+517. uniform|Matching attire worn by members of a group
+518. tuxedo|A formal black evening suit
+519. gown|A long formal dress
+520. pajamas|Loose comfortable clothing worn for sleeping
+521. sofa|A long upholstered seat for multiple people
+522. couch|A comfortable living room seat for relaxing
+523. armchair|A single seat with side rests for arms
+524. bookshelf|A piece of furniture with shelves for books
+525. desk|A flat table used for studying or office work
+526. stool|A backless seat supported by legs
+527. bench|A long seat for two or more people
+528. cabinet|A cupboard with shelves or drawers
+529. drawer|A sliding storage compartment inside furniture
+530. carpet|A thick woven floor covering
+531. rug|A smaller woven mat covering part of a floor
+532. doormat|A mat placed at an entrance for wiping shoes
+533. lampshade|A cover placed over a bulb to soften light
+534. chandelier|A decorative branched ceiling light fixture
+535. candle|A wax stick with a wick that burns for light
+536. clock|A device that displays the time of day
+537. alarm|A device or sound that alerts or wakes you
+538. telephone|A device used to transmit voice over distance
+539. television|An electronic screen that receives broadcasts
+540. remote|A wireless handheld controller for electronics
+541. microwave|An appliance that heats food using radio waves
+542. oven|An enclosed heated chamber for baking or roasting
+543. stove|A cooking appliance with heated burners
+544. dishwasher|A machine that automatically washes dishes
+545. vacuum|A machine that cleans floors using suction
+546. iron|A heated appliance used to press wrinkles from clothes
+547. hanger|A shaped frame for hanging clothes in a closet
+548. bucket|A cylindrical container with a handle for carrying liquids
+549. mop|A long-handled tool with absorbent fibers for cleaning floors
+550. broom|A long-handled brush for sweeping floors
+551. dustpan|A flat scoop used to collect swept dirt
+552. sponge|A porous pad used for washing and absorbing water
+553. towel|An absorbent cloth for drying skin or dishes
+554. soap|A cleansing substance used with water
+555. shampoo|A liquid cleanser used to wash hair
+556. toothbrush|A small brush used to clean teeth
+557. toothpaste|A paste applied to clean and protect teeth
+558. comb|A toothed strip used to untangle hair
+559. hairdryer|A handheld blower that dries wet hair
+560. razor|A bladed tool used for shaving hair
+561. plate|A flat round dish used for serving food
+562. bowl|A deep round dish for soup or cereal
+563. spoon|An eating utensil with a small shallow bowl
+564. fork|An eating utensil with pointed prongs
+565. knife|A sharp-edged utensil used for cutting
+566. teacup|A small handled cup for drinking tea
+567. mug|A sturdy cylindrical cup for hot drinks
+568. pitcher|A container with a spout and handle for pouring liquids
+569. thermos|An insulated bottle that keeps drinks hot or cold
+570. tray|A flat board with raised edges for carrying items
+571. basket|A woven container used to hold or carry goods
+572. jar|A wide-mouthed glass container with a lid
+573. bottle|A narrow-necked container for liquids
+574. napkin|A cloth or paper square used while eating
+575. tablecloth|A cloth spread over a dining table
+576. valley|A low area of land between hills or mountains
+577. canyon|A deep narrow valley with steep rocky sides
+578. plateau|A flat elevated area of land
+579. glacier|A slow-moving river of dense ice
+580. iceberg|A massive floating chunk of glacial ice
+581. cliff|A steep vertical rock face
+582. cave|A natural hollow chamber underground or in a hillside
+583. cavern|A large underground cave
+584. oasis|A fertile green spot in a desert with water
+585. peninsula|Land bordered by water on three sides
+586. archipelago|A group or chain of islands
+587. strait|A narrow waterway connecting two larger seas
+588. lagoon|A shallow body of water separated from a sea
+589. swamp|A wetland area dominated by woody plants
+590. marsh|A grassy wetland area
+591. tundra|A cold treeless polar plain
+592. prairie|A large open area of flat grassland
+593. savanna|A tropical grassland with scattered trees
+594. meadow|A grassy field often filled with wildflowers
+595. pond|A small still body of fresh water
+596. lake|A large inland body of water
+597. stream|A small narrow flowing body of water
+598. creek|A natural stream smaller than a river
+599. geyser|A hot spring that periodically shoots steam and water
+600. coral|A colorful marine organism forming underwater reefs
+601. horizon|The line where the earth seems to meet the sky
+602. sunrise|The time in the morning when the sun appears
+603. sunset|The time in the evening when the sun goes down
+604. twilight|Soft glowing light just after sunset or before sunrise
+605. midnight|Twelve o'clock at night
+606. dawn|The first light of day
+607. dusk|The darker stage of evening twilight
+608. monsoon|A seasonal wind bringing heavy rain
+609. blizzard|A severe snowstorm with strong winds
+610. hailstorm|A storm that drops pellets of frozen rain
+611. fog|A thick cloud of tiny water droplets near the ground
+612. mist|Light thin fog hovering above ground or water
+613. frost|A thin layer of ice crystals formed on cold surfaces
+614. dew|Tiny water drops formed on cool surfaces overnight
+615. snowflake|A delicate six-sided crystal of frozen water
+616. icicle|A hanging spike of frozen dripping water
+617. puddle|A small shallow pool of rainwater on the ground
+618. mud|Wet soft soil mixed with water
+619. pebble|A small smooth rounded stone
+620. boulder|A very large heavy rock
+621. sand|Tiny loose grains of worn rock found on beaches
+622. soil|The upper layer of earth where plants grow
+623. clay|Sticky fine-grained earth molded into pottery
+624. fossil|Preserved remains of ancient life inside rock
+625. magma|Molten rock beneath Earth's surface
+626. orbit|The curved path of one celestial body around another
+627. gravity|The force that pulls objects toward one another
+628. meteor|A bright streak in the sky from burning space rock
+629. nebula|A giant cloud of dust and gas in outer space
+630. supernova|The explosive death of a massive star
+631. blackhole|A space region where gravity prevents light from escaping
+632. constellation|A recognizable pattern of stars in the night sky
+633. spacecraft|A vehicle designed to travel beyond Earth's atmosphere
+634. spacesuit|A pressurized suit worn by astronauts in space
+635. observatory|A domed building equipped to study stars and planets
+636. planetarium|A theater displaying projections of the night sky
+637. atmosphere|The layer of gases surrounding a planet
+638. ozone|A gas layer that shields Earth from ultraviolet rays
+639. equator|An imaginary line dividing Earth into north and south
+640. hemisphere|Half of the Earth or a sphere
+641. latitude|Distance north or south of the equator
+642. longitude|Distance east or west of the prime meridian
+643. continent|One of Earth's seven main landmasses
+644. country|A nation with its own government and borders
+645. capital|The main city where a country's government sits
+646. border|The dividing line between two regions or countries
+647. harbor|A sheltered coastal area where ships dock
+648. lighthouse|A tall tower with a bright beam guiding ships
+649. bridge|A structure built to span over water or roads
+650. tunnel|An underground passage dug through a hill or beneath water
+651. highway|A main public road connecting cities
+652. sidewalk|A paved path alongside a street for pedestrians
+653. traffic|Vehicles moving along roads
+654. crosswalk|A marked path where pedestrians safely cross a street
+655. roundabout|A circular road intersection
+656. garage|A building for parking or repairing vehicles
+657. warehouse|A large building used for storing goods
+658. factory|A building where products are manufactured
+659. skyscraper|A very tall multi-story city building
+660. castle|A large fortified stone residence from medieval times
+661. palace|A grand residence of a king or ruler
+662. temple|A sacred building used for worship
+663. cathedral|A large and important Christian church
+664. mosque|A Muslim place of worship
+665. monastery|A residence where monks live and pray
+666. stadium|A large sports arena surrounded by tiered seating
+667. theater|A building where plays or performances are staged
+668. aquarium|A building with large tanks displaying aquatic life
+669. zoo|A park where wild animals are kept for public viewing
+670. botanical|Relating to the scientific study of plants
+671. carnival|A lively public festival with rides and parades
+672. circus|A traveling show with acrobats and performers
+673. carousel|A rotating amusement ride with painted horses
+674. playground|An outdoor area with swings and slides for children
+675. fountain|A decorative structure spraying jets of water
+676. statue|A carved or cast sculpture of a person or animal
+677. monument|A structure built to honor a person or historic event
+678. pyramid|A huge ancient stone tomb with triangular sides
+679. sphinx|A mythical statue with a lion's body and human head
+680. pagoda|A tiered Asian temple tower with curving roofs
+681. architect|A professional who designs buildings
+682. carpenter|A craftsperson who builds and repairs wooden items
+683. plumber|A worker who installs and repairs water pipes
+684. electrician|A technician who installs and repairs electrical wiring
+685. mechanic|A worker skilled in repairing engines and machines
+686. pilot|A person trained to fly an aircraft
+687. captain|The commander of a ship or sports team
+688. sailor|A crew member working aboard a ship
+689. soldier|A person serving in an army
+690. detective|An investigator who solves crimes and mysteries
+691. lawyer|A professional who advises and represents clients in law
+692. judge|An official who presides over court trials
+693. journalist|A writer who reports news for media
+694. author|A writer of books, stories, or articles
+695. poet|A person who writes poems
+696. librarian|A specialist who manages library collections
+697. accountant|A professional who keeps financial records
+698. banker|An executive who works in banking and finance
+699. tailor|A person who makes or alters fitted clothes
+700. cobbler|A craftsperson who repairs shoes
+701. barber|A person who cuts hair and trims beards
+702. florist|A person who arranges and sells flowers
+703. potter|A craftsperson who shapes clay into vessels
+704. blacksmith|A metalworker who forges iron with hammer and anvil
+705. jeweler|A maker or seller of gems and ornaments
+706. photographer|A person who takes professional pictures
+707. magician|A performer who creates illusions and tricks
+708. comedian|An entertainer who tells jokes to make people laugh
+709. referee|An official who enforces rules during a sports match
+710. coach|A trainer who guides athletes or teams
+711. athlete|A person trained in sports and physical competition
+712. gymnast|An athlete skilled in tumbling and balance routines
+713. archer|A person who shoots arrows with a bow
+714. wrestler|An athlete who competes in grappling combat
+715. boxer|A fighter who competes with padded gloves in a ring
+716. skater|A person who glides on ice or wheeled skates
+717. surfer|A person who rides ocean waves on a board
+718. diver|A swimmer who plunges underwater
+719. climber|A person who scales mountains or rock walls
+720. hiker|A person who walks long trails in nature
+721. basketball|A team sport played by shooting a ball into a hoop
+722. baseball|A bat-and-ball sport with bases and innings
+723. golf|A sport where players hit a small ball into holes
+724. rugby|A contact team sport played with an oval ball
+725. bowling|A game of rolling a heavy ball to knock down pins
+726. billiards|A cue sport played on a cloth-covered pocket table
+727. archery|The sport of shooting arrows at a target
+728. fencing|The sport of sword fighting with blunted blades
+729. karate|A martial art using strikes, kicks, and blocks
+730. judo|A martial art focused on throws and grappling
+731. marathon|A long-distance foot race of over 42 kilometers
+732. sprint|A short high-speed running race
+733. relay|A team race where runners pass a baton
+734. trophy|A cup or prize awarded to a winner
+735. medal|A metal disc awarded for achievement in competition
+736. scoreboard|A large board showing match points and time
+737. whistle|A small instrument blown by referees to stop play
+738. kneepad|Protective gear worn over the knees in sports
+739. dumbbell|A short bar with weights at both ends for exercise
+740. treadmill|An indoor machine for walking or running in place
+741. flute|A woodwind musical instrument played by blowing across a hole
+742. clarinet|A single-reed woodwind musical instrument
+743. saxophone|A curved brass woodwind instrument popular in jazz
+744. trombone|A brass instrument with a sliding U-shaped tube
+745. cello|A large low-pitched string instrument played seated
+746. harp|A tall triangular instrument with plucked vertical strings
+747. banjo|A round-bodied string instrument popular in folk music
+748. ukulele|A small four-stringed guitar from Hawaii
+749. accordion|A bellows-driven portable keyboard instrument
+750. harmonica|A small rectangular wind instrument played with the mouth
+751. xylophone|A percussion instrument with wooden bars struck by mallets
+752. tambourine|A handheld drum frame fitted with metal jingles
+753. cymbals|A pair of brass discs clashed together in percussion
+754. orchestra|A large ensemble of classical musicians
+755. symphony|An elaborate musical composition for a full orchestra
+756. melody|A pleasing sequence of musical notes
+757. rhythm|A regular repeated pattern of beats in music
+758. harmony|Musical notes sounding together pleasingly
+759. chorus|A repeated refrain in a song or group of singers
+760. concert|A live musical performance before an audience
+761. oxygen|A colorless gas essential for human breathing
+762. hydrogen|The lightest and most abundant chemical element
+763. nitrogen|The gas making up most of Earth's atmosphere
+764. carbon|The chemical element forming the basis of organic life
+765. helium|A light gas used to make party balloons float
+766. sodium|A reactive metal found in common table salt
+767. calcium|A mineral essential for strong bones and teeth
+768. steel|A strong alloy made primarily of iron and carbon
+769. copper|A reddish metal widely used in electrical wires
+770. silver|A shiny white precious metal
+771. gold|A valuable yellow precious metal
+772. platinum|A rare silvery-white precious metal
+773. mercury|The only metal that is liquid at room temperature
+774. molecule|Two or more atoms chemically bonded together
+775. atom|The smallest unit of a chemical element
+776. electron|A negatively charged subatomic particle
+777. proton|A positively charged particle in an atomic nucleus
+778. neutron|An uncharged particle inside an atomic nucleus
+779. magnet|An object that attracts iron and steel
+780. electromagnet|A temporary magnet powered by electric current
+781. voltage|Electrical potential difference between two points
+782. current|The flow of electric charge through a conductor
+783. circuit|A closed path allowing electricity to flow
+784. friction|Resistance when two surfaces rub against each other
+785. momentum|The product of an object's mass and velocity
+786. velocity|Speed of an object in a given direction
+787. energy|The capacity to do work or produce heat
+788. pendulum|A suspended weight swinging back and forth
+789. prism|A glass wedge that splits white light into colors
+790. spectrum|The band of colors produced when light disperses
+791. nucleus|The central control core of a cell or atom
+792. chromosome|A threadlike structure carrying genetic DNA
+793. genetics|The study of heredity and inherited traits
+794. bacteria|Microscopic single-celled organisms
+795. virus|A tiny infectious agent that replicates inside living cells
+796. protein|An essential biomolecule built from amino acids
+797. vitamin|An organic nutrient needed in small amounts for health
+798. skeleton|The internal framework of bones in a body
+799. muscle|Body tissue that contracts to produce movement
+800. heart|The muscular organ that pumps blood through the body
+801. lungs|The pair of organs used for breathing air
+802. brain|The organ inside the skull controlling thought and movement
+803. stomach|The digestive organ that breaks down food
+804. kidney|An organ that filters waste from the blood
+805. liver|A large organ that detoxifies blood and aids digestion
+806. artery|A blood vessel carrying blood away from the heart
+807. vein|A blood vessel returning blood to the heart
+808. spine|The column of bones running down the back
+809. skull|The bony structure protecting the brain
+810. ribcage|The curved bones protecting the heart and lungs
+811. ankle|The joint connecting the foot to the leg
+812. wrist|The joint connecting the hand to the forearm
+813. elbow|The middle joint where the arm bends
+814. shoulder|The joint connecting the arm to the torso
+815. forehead|The upper part of the face above the eyebrows
+816. eyebrow|The strip of hair growing above each eye
+817. eyelash|Short curved hairs on the edge of the eyelids
+818. thumb|The short thick innermost digit of the human hand
+819. knuckle|A joint of a finger
+820. heel|The rounded back part of the human foot
+821. flower|The colorful blossom of a plant
+822. petal|One of the colored leaf-like parts of a blossom
+823. stem|The main stalk supporting a plant
+824. root|The underground part of a plant absorbing water
+825. leaf|A flat green plant organ that captures sunlight
+826. twig|A small slender shoot growing from a tree branch
+827. trunk|The thick main wooden stem of a tree
+828. bark|The protective outer covering of a tree trunk
+829. seed|A tiny plant embryo enclosed in a protective coat
+830. pollen|Fine yellow powder produced by flowers
+831. nectar|Sweet liquid inside flowers that attracts bees
+832. rose|A fragrant garden flower with thorny stems
+833. lotus|An aquatic flower rooted in muddy water
+834. sunflower|A tall plant with a large yellow bloom facing light
+835. tulip|A cup-shaped spring garden flower
+836. jasmine|A small white flower known for its sweet scent
+837. marigold|A bright orange or yellow garden flower
+838. daisy|A white flower with a bright yellow center
+839. orchid|An exotic flower with intricate petals
+840. bamboo|A tall hollow woody grass eaten by pandas
+841. cactus|A spiky desert plant that stores water
+842. palm|A tropical tree with large fan-shaped or feathery fronds
+843. oak|A strong hardwood tree producing acorns
+844. pine|An evergreen conifer tree bearing cones
+845. maple|A tree famous for star-shaped leaves and sweet syrup
+846. willow|A graceful tree with drooping slender branches
+847. acorn|The nut produced by an oak tree
+848. clover|A small plant typically having three leaves
+849. fern|A flowerless plant with feathery green fronds
+850. moss|A soft green plant growing in damp shaded mats
+851. carriage|A wheeled horse-drawn passenger vehicle
+852. wagon|A four-wheeled vehicle used for hauling loads
+853. caravan|A group of travelers or a towed living trailer
+854. stretcher|A wheeled frame used to carry injured patients
+855. firetruck|An emergency vehicle equipped with hoses and ladders
+856. sedan|A standard four-door passenger car
+857. minivan|A boxy family vehicle with sliding doors
+858. limousine|A long luxurious chauffeured car
+859. trolley|A wheeled cart or streetcar powered by overhead wires
+860. tram|A passenger rail vehicle running on city streets
+861. ferry|A boat that carries passengers and cars across water
+862. sailboat|A boat propelled by wind catching fabric sails
+863. kayak|A narrow paddle boat steered with a double-bladed oar
+864. lifeboat|A small rescue boat kept aboard large ships
+865. glider|An engineless aircraft that rides air currents
+866. blimp|A large steerable airship filled with gas
+867. hovercraft|A craft that glides over land or water on an air cushion
+868. snowmobile|A motorized vehicle with skis for riding on snow
+869. skateboard|A narrow board on four small wheels ridden standing up
+870. tricycle|A three-wheeled pedal vehicle for young children
+871. anchor|A heavy metal hook dropped to hold a ship in place
+872. compassrose|A circular diagram showing cardinal directions on a map
+873. rudder|A hinged blade used to steer a boat or plane
+874. propeller|Rotating blades that push a plane or boat forward
+875. cockpit|The compartment where a pilot controls an aircraft
+876. runway|A paved strip where airplanes take off and land
+877. luggage|Bags and cases packed for a journey
+878. itinerary|A planned schedule of a trip
+879. souvenir|A keepsake bought to remember a visited place
+880. postcard|A stamped picture card mailed while traveling
+881. adventure|An exciting or daring experience
+882. mystery|Something puzzling that needs to be solved
+883. legend|A traditional story passed down over generations
+884. fantasy|A genre featuring magic and imaginary worlds
+885. comedy|A humorous story meant to make audiences laugh
+886. tragedy|A serious drama with a sad ending
+887. novel|A long fictional book with characters and plot
+888. biography|The written life story of a real person
+889. fable|A short moral tale often featuring talking animals
+890. proverb|A short wise saying expressing common truth
+891. riddle|A clever word puzzle waiting to be guessed
+892. puzzle|A game or problem that tests ingenuity
+893. labyrinth|A complicated network of winding paths
+894. treasure|A collection of gold, jewels, or valuable items
+895. map|A drawn chart showing roads, terrain, or locations
+896. lantern|A portable lamp enclosed in glass or metal
+897. torch|A burning stick or handheld light source
+898. campfire|An outdoor fire lit at a campsite
+899. tent|A portable fabric shelter used when camping
+900. sleepingbag|An insulated zippered bag for sleeping outdoors
+901. courage|Bravery in the face of fear or difficulty
+902. honesty|The quality of being truthful and sincere
+903. kindness|The quality of being friendly, generous, and caring
+904. patience|The ability to wait calmly without frustration
+905. wisdom|Sound judgment gained from knowledge and experience
+906. gratitude|The feeling of being thankful
+907. curiosity|A strong desire to learn and explore
+908. creativity|The ability to imagine and make original things
+909. tranquility|A state of calm and peaceful quietness
+910. justice|Fairness in the way people are treated
+911. freedom|The power or right to act and speak without restraint
+912. victory|Success in winning a game, battle, or challenge
+913. triumph|A great victory or achievement
+914. celebration|A joyful event marking a special occasion
+915. festival|An organized series of cultural events or holidays
+916. birthday|The yearly anniversary of when someone was born
+917. holiday|A day of rest, festivity, or celebration
+918. fireworks|Explosive displays that light up the night sky
+919. balloon|A thin rubber bag inflated with air or gas
+920. confetti|Tiny colorful paper scraps thrown at celebrations
+921. triangle|A polygon with three sides and three angles
+922. square|A shape with four equal sides and right angles
+923. rectangle|A four-sided shape with opposite sides equal
+924. circle|A perfectly round flat shape
+925. oval|A stretched rounded shape like an egg
+926. pentagon|A polygon with five straight sides
+927. hexagon|A polygon with six straight sides
+928. octagon|A polygon with eight straight sides
+929. sphere|A perfectly round three-dimensional ball shape
+930. cylinder|A 3D shape with two circular ends like a can
+931. tetrahedron|A 3D shape with four triangular faces
+932. cube|A 3D shape with six equal square faces
+933. cone|A 3D shape tapering from a circular base to a point
+934. fraction|A number representing part of a whole
+935. percentage|A rate or proportion out of one hundred
+936. equation|A mathematical statement showing two expressions are equal
+937. geometry|The branch of math studying shapes and space
+938. algebra|The branch of math using letters for unknown numbers
+939. calculus|Advanced math studying rates of change and curves
+940. statistics|The science of collecting and analyzing numerical data
+941. crimson|A rich deep red color
+942. scarlet|A bright vivid red color
+943. turquoise|A greenish-blue color named after a mineral
+944. magenta|A bright purplish-red color
+945. lavender|A pale purple color named after a fragrant plant
+946. indigo|A deep color between blue and violet
+947. violet|A bluish-purple color at the end of the spectrum
+948. amber|A warm golden-orange color or fossilized resin
+949. ivory|A creamy off-white color
+950. charcoal|A dark gray-black color or burnt wood fuel
+951. velvet|A soft fabric with a smooth dense pile
+952. silk|A smooth lustrous fiber spun by silkworms
+953. cotton|A soft white plant fiber woven into cloth
+954. wool|Warm curly fiber sheared from sheep
+955. denim|Sturdy twilled cotton cloth used for jeans
+956. leather|Tanned animal hide used for shoes and bags
+957. linen|Cool breathable fabric woven from flax fibers
+958. nylon|A strong synthetic fiber used in ropes and fabrics
+959. ribbon|A narrow strip of decorative fabric
+960. buttonhole|A stitched slit in fabric for fastening a button
+961. hammerhead|The heavy striking head of a hammer
+962. saw|A toothed blade tool used for cutting wood
+963. chisel|A sharp-edged hand tool for carving wood or stone
+964. sandpaper|Abrasive paper used to smooth rough surfaces
+965. paintbrush|A bristled tool used to apply paint
+966. roller|A cylindrical tool for painting walls evenly
+967. tape|A sticky strip used for fastening or sealing
+968. glue|A liquid adhesive used to stick things together
+969. nail|A thin pointed metal pin driven into wood
+970. screw|A threaded metal fastener turned with a driver
+971. padlock|A detachable lock fastened with a U-shaped shackle
+972. key|A shaped metal tool used to open a lock
+973. hinge|A jointed metal bracket allowing a door to swing
+974. doorknob|A round handle turned to open a door
+975. windowpane|A sheet of glass set inside a window frame
+976. rooftop|The outer top surface of a building
+977. staircase|A flight of steps leading between building floors
+978. veranda|A roofed open porch along the side of a house
+979. driveway|A short private road leading to a house or garage
+980. mailbox|A box near a home for receiving postal letters
+981. envelope|A folded paper cover used to seal a letter
+982. stamp|A small adhesive postage label placed on mail
+983. parcel|A wrapped box or package sent through mail
+984. receipt|A printed slip confirming payment for a purchase
+985. invoice|An itemized bill sent for goods or services
+986. coupon|A voucher entitling a shopper to a discount
+987. currency|The system of money used in a country
+988. coin|A flat round piece of stamped metal money
+989. banknote|A printed piece of paper money
+990. vault|A strongly built secure room for storing valuables
+991. hourglass|A glass timer measuring time using falling sand
+992. stopwatch|A watch with buttons to time races precisely
+993. metronome|A device that clicks steadily to keep musical tempo
+994. kaleidoscope|A tube with mirrors creating shifting colorful patterns
+995. periscope|An optical tube with mirrors for seeing over obstacles
+996. binoculars|Twin small telescopes held to both eyes
+997. magnifier|A handheld glass lens that makes small objects look bigger
+998. barometer|A scientific instrument that measures air pressure
+999. origami|The Japanese art of folding paper into shapes
+1000. encore|An extra performance demanded by an enthusiastic audience
