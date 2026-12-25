@@ -6,7 +6,7 @@ A full-stack Hangman word-guessing game built with a **Java HTTP backend** (`com
 
 ## Features
 
-- **300 Words & Hints Database**: Uses `words.txt` with 300 words across animals, science, technology, food, sports, and everyday objects.
+- **1000 Words & Hints Database**: Uses `words.txt` with 300 words across animals, science, technology, food, sports, and everyday objects.
 - **Pure Java Backend Server**: Built using Java's standard `HttpServer` (no Spring Boot or external libraries required).
 - **Secure API Design**: The secret word (`answer`) stays `null` in API responses until the round ends.
 - **Original Game Rules Preserved**:
